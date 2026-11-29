@@ -68,7 +68,7 @@ Repository Language Distribution
   font-family="Arial"
   font-size="14"
 >
-JavaScript
+Python
 </text>
 
 
@@ -111,7 +111,7 @@ JavaScript
   font-family="Arial"
   font-size="14"
 >
-Python
+JavaScript
 </text>
 
 
@@ -128,7 +128,7 @@ Python
 <rect
   x="190"
   y="123"
-  width="639.3263131349055"
+  width="646.6142947888105"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -144,7 +144,7 @@ Python
   font-size="14"
   font-weight="700"
 >
-32.8%
+33.1%
 </text>
 
 <text
@@ -171,7 +171,7 @@ HTML
 <rect
   x="190"
   y="171"
-  width="350.2131439582539"
+  width="348.38896170205925"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -187,7 +187,7 @@ HTML
   font-size="14"
   font-weight="700"
 >
-18.0%
+17.8%
 </text>
 
 <text
@@ -214,7 +214,7 @@ CSS
 <rect
   x="190"
   y="219"
-  width="197.2162768592102"
+  width="196.1890212033739"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -230,7 +230,7 @@ CSS
   font-size="14"
   font-weight="700"
 >
-10.1%
+10.0%
 </text>
 
 <text
@@ -257,7 +257,7 @@ TypeScript
 <rect
   x="190"
   y="267"
-  width="74.43420261366062"
+  width="74.08412199377648"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -300,7 +300,7 @@ Java
 <rect
   x="190"
   y="315"
-  width="37.23181203887513"
+  width="37.03787982342582"
   height="24"
   rx="6"
   fill="#00FF88"
