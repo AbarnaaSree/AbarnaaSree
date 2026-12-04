@@ -101,7 +101,7 @@ Python
   font-size="14"
   font-weight="700"
 >
-37.3%
+37.7%
 </text>
 
 <text
@@ -128,7 +128,7 @@ JavaScript
 <rect
   x="190"
   y="123"
-  width="522.7025909753304"
+  width="521.3438143207549"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -144,7 +144,7 @@ JavaScript
   font-size="14"
   font-weight="700"
 >
-30.0%
+30.2%
 </text>
 
 <text
@@ -171,7 +171,7 @@ HTML
 <rect
   x="190"
   y="171"
-  width="281.62664267783947"
+  width="260.89123679902036"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -187,7 +187,7 @@ HTML
   font-size="14"
   font-weight="700"
 >
-16.1%
+15.1%
 </text>
 
 <text
@@ -214,7 +214,7 @@ CSS
 <rect
   x="190"
   y="219"
-  width="160.7401133836076"
+  width="172.96702807587792"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -230,7 +230,7 @@ CSS
   font-size="14"
   font-weight="700"
 >
-9.2%
+10.0%
 </text>
 
 <text
@@ -257,7 +257,7 @@ TypeScript
 <rect
   x="190"
   y="267"
-  width="97.31913156632395"
+  width="90.05651504962812"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -273,7 +273,7 @@ TypeScript
   font-size="14"
   font-weight="700"
 >
-5.6%
+5.2%
 </text>
 
 <text
@@ -300,7 +300,7 @@ Java
 <rect
   x="190"
   y="315"
-  width="29.940253260656196"
+  width="27.705907615096187"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -316,7 +316,7 @@ Java
   font-size="14"
   font-weight="700"
 >
-1.7%
+1.6%
 </text>
 
 <text
