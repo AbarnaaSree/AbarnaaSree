@@ -68,7 +68,7 @@ Repository Language Distribution
   font-family="Arial"
   font-size="14"
 >
-JavaScript
+Python
 </text>
 
 
@@ -101,7 +101,7 @@ JavaScript
   font-size="14"
   font-weight="700"
 >
-41.0%
+39.0%
 </text>
 
 <text
@@ -111,7 +111,7 @@ JavaScript
   font-family="Arial"
   font-size="14"
 >
-Python
+JavaScript
 </text>
 
 
@@ -128,7 +128,7 @@ Python
 <rect
   x="190"
   y="123"
-  width="542.3171498240672"
+  width="635.0420182978056"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -144,7 +144,7 @@ Python
   font-size="14"
   font-weight="700"
 >
-34.2%
+38.1%
 </text>
 
 <text
@@ -171,7 +171,7 @@ HTML
 <rect
   x="190"
   y="171"
-  width="171.25380608847811"
+  width="167.31286563016644"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -187,7 +187,7 @@ HTML
   font-size="14"
   font-weight="700"
 >
-10.8%
+10.0%
 </text>
 
 <text
@@ -214,7 +214,7 @@ CSS
 <rect
   x="190"
   y="219"
-  width="123.46998401758698"
+  width="120.62865823034807"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -230,7 +230,7 @@ CSS
   font-size="14"
   font-weight="700"
 >
-7.8%
+7.2%
 </text>
 
 <text
@@ -257,7 +257,7 @@ TypeScript
 <rect
   x="190"
   y="267"
-  width="61.204271663118526"
+  width="59.795821854452285"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -273,7 +273,7 @@ TypeScript
   font-size="14"
   font-weight="700"
 >
-3.9%
+3.6%
 </text>
 
 <text
@@ -300,7 +300,7 @@ Java
 <rect
   x="190"
   y="315"
-  width="18.186667319439795"
+  width="17.76815064715045"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -343,7 +343,7 @@ Batchfile
 <rect
   x="190"
   y="363"
-  width="9.065360488695443"
+  width="8.856745878982057"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -359,7 +359,7 @@ Batchfile
   font-size="14"
   font-weight="700"
 >
-0.6%
+0.5%
 </text>
 
 <text
@@ -386,7 +386,7 @@ Shell
 <rect
   x="190"
   y="411"
-  width="7.787833467046538"
+  width="7.6086176662775875"
   height="24"
   rx="6"
   fill="#00FF88"
