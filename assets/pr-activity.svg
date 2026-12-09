@@ -101,7 +101,7 @@ Pull Request Activity
 </text>
 
 <circle
-  cx="307.5"
+  cx="260"
   cy="163.47826086956522"
   r="6"
   fill="#00FF88"
@@ -113,7 +113,7 @@ Pull Request Activity
 </circle>
 
 <text
-  x="307.5"
+  x="260"
   y="348"
   fill="#A7AAB5"
   font-family="Arial"
@@ -124,7 +124,7 @@ Pull Request Activity
 </text>
 
 <circle
-  cx="545"
+  cx="450"
   cy="80"
   r="6"
   fill="#00FF88"
@@ -136,7 +136,7 @@ Pull Request Activity
 </circle>
 
 <text
-  x="545"
+  x="450"
   y="348"
   fill="#A7AAB5"
   font-family="Arial"
@@ -147,7 +147,7 @@ Pull Request Activity
 </text>
 
 <circle
-  cx="782.5"
+  cx="640"
   cy="288.69565217391306"
   r="6"
   fill="#00FF88"
@@ -159,7 +159,7 @@ Pull Request Activity
 </circle>
 
 <text
-  x="782.5"
+  x="640"
   y="348"
   fill="#A7AAB5"
   font-family="Arial"
@@ -170,7 +170,7 @@ Pull Request Activity
 </text>
 
 <circle
-  cx="1020"
+  cx="830"
   cy="236.52173913043478"
   r="6"
   fill="#00FF88"
@@ -182,7 +182,7 @@ Pull Request Activity
 </circle>
 
 <text
-  x="1020"
+  x="830"
   y="348"
   fill="#A7AAB5"
   font-family="Arial"
@@ -192,8 +192,31 @@ Pull Request Activity
 2026-11
 </text>
 
+<circle
+  cx="1020"
+  cy="278.2608695652174"
+  r="6"
+  fill="#00FF88"
+  filter="url(#strongGlow)"
+>
+<title>
+2026-12: 4 PRs
+</title>
+</circle>
+
+<text
+  x="1020"
+  y="348"
+  fill="#A7AAB5"
+  font-family="Arial"
+  font-size="12"
+  text-anchor="middle"
+>
+2026-12
+</text>
+
 <polyline
-  points="70,278.2608695652174 307.5,163.47826086956522 545,80 782.5,288.69565217391306 1020,236.52173913043478"
+  points="70,278.2608695652174 260,163.47826086956522 450,80 640,288.69565217391306 830,236.52173913043478 1020,278.2608695652174"
   fill="none"
   stroke="#00FF88"
   filter="url(#greenGlow)"

@@ -18,13 +18,58 @@
 <!--START_MERGED_PRS-->
 <div align="center">
 
-**🔀 53 Total PRs**
+**🔀 57 Total PRs**
 &nbsp;&nbsp; • &nbsp;&nbsp;
-**🟢 14 Merged PRs**
+**🟢 17 Merged PRs**
 
 </div>
 
 <table width="100%">
+
+
+<tr>
+<td>
+
+ **feat: Mode A ETL, oracle scorer and verified Cypher (Phase 2, §5, App. A)**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/3">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+ **ci: Phase 0 guardrail gates and CI workflow**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/2">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+ **feat: freeze seed schema and worker RPC contract (Phase 1)**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/1">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
 
 
 <tr>
@@ -132,57 +177,12 @@
 </tr>
 
 
-<tr>
-<td>
-
- **fix: enforce parent-first langchain splitter imports**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/6226">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
-<tr>
-<td>
-
- **feat(cognito): implement user MFA preferences**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/floci-io/floci/pull/2896">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
-<tr>
-<td>
-
- **fix(cloudformation): resolve IAM assume role policy intrinsics**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/floci-io/floci/pull/2630">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
 </table>
 
 <div align="center">
 
 <sub>
-Showing latest 10 of 14 merged pull requests
+Showing latest 10 of 17 merged pull requests
 &nbsp; • &nbsp;
 </sub>
 
