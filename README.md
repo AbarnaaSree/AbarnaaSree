@@ -18,13 +18,28 @@
 <!--START_MERGED_PRS-->
 <div align="center">
 
-**🔀 57 Total PRs**
+**🔀 59 Total PRs**
 &nbsp;&nbsp; • &nbsp;&nbsp;
-**🟢 17 Merged PRs**
+**🟢 18 Merged PRs**
 
 </div>
 
 <table width="100%">
+
+
+<tr>
+<td>
+
+ **feat: real Relate worker, benchmark (prereg-v1), judge.sh, docs (Phases 3-9, Tier 1)**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/4">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
 
 
 <tr>
@@ -162,27 +177,12 @@
 </tr>
 
 
-<tr>
-<td>
-
- **fix(dynamodb): append list values for out-of-range indexes**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/floci-io/floci/pull/3088">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
 </table>
 
 <div align="center">
 
 <sub>
-Showing latest 10 of 17 merged pull requests
+Showing latest 10 of 18 merged pull requests
 &nbsp; • &nbsp;
 </sub>
 
