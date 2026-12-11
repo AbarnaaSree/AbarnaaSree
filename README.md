@@ -18,13 +18,103 @@
 <!--START_MERGED_PRS-->
 <div align="center">
 
-**🔀 59 Total PRs**
+**🔀 63 Total PRs**
 &nbsp;&nbsp; • &nbsp;&nbsp;
-**🟢 18 Merged PRs**
+**🟢 24 Merged PRs**
 
 </div>
 
 <table width="100%">
+
+
+<tr>
+<td>
+
+ **feat: hands-free demo, OPFS store in the app, wording gate, review fixes**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/10">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+ **docs: link the live demo**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/9">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+ **fix: ship HPO content unaltered and show the HPO acknowledgement**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/8">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+ **Final polish: IS_A walk for the ruled-out penalty, README reframe, graph labels, new screenshots**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/7">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+ **Graph console and in-app agent over the in-tab Relate graph**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/6">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
+
+
+<tr>
+<td>
+
+ **feat: connected-context graph, MCP agent interface, judge-facing polish**
+
+</td>
+
+<td align="right">
+<a href="https://github.com/AbarnaaSree/phenotrace/pull/5">
+<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
+</a>
+</td>
+</tr>
 
 
 <tr>
@@ -87,102 +177,12 @@
 </tr>
 
 
-<tr>
-<td>
-
- **fix(google_genai): publish AFC tool calls as output messages**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/Arize-ai/openinference/pull/3798">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
-<tr>
-<td>
-
- **test: remove chardet shim from OCR env provisioning tests**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/infiniflow/ragflow/pull/19910">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
-<tr>
-<td>
-
- **fix: walk pdfplumber pages lazily during extraction**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/7346">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
-<tr>
-<td>
-
- **docs: update Flux pricing**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/pollinations/pollinations/pull/14865">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
-<tr>
-<td>
-
- **fix: update workspace chat lastUpdatedAt**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/Mintplex-Labs/anything-llm/pull/6288">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
-<tr>
-<td>
-
- **fix(chat): guard user key against missing session scope**
-
-</td>
-
-<td align="right">
-<a href="https://github.com/LearningCircuit/local-deep-research/pull/6250">
-<img src="https://img.shields.io/badge/VIEW-00C96B?style=flat-square&logo=github&logoColor=000000" />
-</a>
-</td>
-</tr>
-
-
 </table>
 
 <div align="center">
 
 <sub>
-Showing latest 10 of 18 merged pull requests
+Showing latest 10 of 24 merged pull requests
 &nbsp; • &nbsp;
 </sub>
 

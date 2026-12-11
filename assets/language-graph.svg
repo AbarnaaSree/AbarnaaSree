@@ -101,7 +101,7 @@ Python
   font-size="14"
   font-weight="700"
 >
-47.0%
+48.2%
 </text>
 
 <text
@@ -128,7 +128,7 @@ JavaScript
 <rect
   x="190"
   y="123"
-  width="427.9038090099508"
+  width="358.2361993872318"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -144,7 +144,7 @@ JavaScript
   font-size="14"
   font-weight="700"
 >
-31.0%
+26.6%
 </text>
 
 <text
@@ -154,7 +154,7 @@ JavaScript
   font-family="Arial"
   font-size="14"
 >
-HTML
+TypeScript
 </text>
 
 
@@ -171,7 +171,7 @@ HTML
 <rect
   x="190"
   y="171"
-  width="110.69838047913606"
+  width="135.4968962777086"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -187,7 +187,7 @@ HTML
   font-size="14"
   font-weight="700"
 >
-8.0%
+10.1%
 </text>
 
 <text
@@ -197,7 +197,7 @@ HTML
   font-family="Arial"
   font-size="14"
 >
-CSS
+HTML
 </text>
 
 
@@ -214,7 +214,7 @@ CSS
 <rect
   x="190"
   y="219"
-  width="83.25568681756788"
+  width="92.8434387187063"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -230,7 +230,7 @@ CSS
   font-size="14"
   font-weight="700"
 >
-6.0%
+6.9%
 </text>
 
 <text
@@ -240,7 +240,7 @@ CSS
   font-family="Arial"
   font-size="14"
 >
-TypeScript
+CSS
 </text>
 
 
@@ -257,7 +257,7 @@ TypeScript
 <rect
   x="190"
   y="267"
-  width="81.55148845415671"
+  width="87.27207272686947"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -273,7 +273,7 @@ TypeScript
   font-size="14"
   font-weight="700"
 >
-5.9%
+6.5%
 </text>
 
 <text
@@ -300,7 +300,7 @@ Java
 <rect
   x="190"
   y="315"
-  width="11.734329695054006"
+  width="9.823847284834821"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -316,7 +316,7 @@ Java
   font-size="14"
   font-weight="700"
 >
-0.8%
+0.7%
 </text>
 
 <text
@@ -343,7 +343,7 @@ Shell
 <rect
   x="190"
   y="363"
-  width="7.046625102344119"
+  width="5.977261976512119"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -359,7 +359,7 @@ Shell
   font-size="14"
   font-weight="700"
 >
-0.5%
+0.4%
 </text>
 
 <text
@@ -386,7 +386,7 @@ Batchfile
 <rect
   x="190"
   y="411"
-  width="5.849116108544123"
+  width="4.8968134435343496"
   height="24"
   rx="6"
   fill="#00FF88"
