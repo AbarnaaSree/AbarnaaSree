@@ -101,7 +101,7 @@ Python
   font-size="14"
   font-weight="700"
 >
-51.5%
+51.9%
 </text>
 
 <text
@@ -128,7 +128,7 @@ JavaScript
 <rect
   x="190"
   y="123"
-  width="269.6270643093375"
+  width="265.3212024359259"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -144,7 +144,7 @@ JavaScript
   font-size="14"
   font-weight="700"
 >
-21.4%
+21.2%
 </text>
 
 <text
@@ -171,7 +171,7 @@ TypeScript
 <rect
   x="190"
   y="171"
-  width="160.37011160886536"
+  width="157.80904990320826"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -187,7 +187,7 @@ TypeScript
   font-size="14"
   font-weight="700"
 >
-12.7%
+12.6%
 </text>
 
 <text
@@ -214,7 +214,7 @@ CSS
 <rect
   x="190"
   y="219"
-  width="93.07115373347138"
+  width="91.58483583210663"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -230,7 +230,7 @@ CSS
   font-size="14"
   font-weight="700"
 >
-7.4%
+7.3%
 </text>
 
 <text
@@ -257,7 +257,7 @@ HTML
 <rect
   x="190"
   y="267"
-  width="69.8056026324797"
+  width="68.69082847694139"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -300,7 +300,7 @@ Java
 <rect
   x="190"
   y="315"
-  width="7.374455635820245"
+  width="7.256687831461354"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -343,7 +343,7 @@ Shell
 <rect
   x="190"
   y="363"
-  width="4.623265246919846"
+  width="4.549433112863221"
   height="24"
   rx="6"
   fill="#00FF88"
@@ -386,7 +386,7 @@ Batchfile
 <rect
   x="190"
   y="411"
-  width="3.6758850630727613"
+  width="3.6171823012240125"
   height="24"
   rx="6"
   fill="#00FF88"
